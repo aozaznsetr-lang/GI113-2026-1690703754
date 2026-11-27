@@ -21,13 +21,11 @@ namespace Lab07
             Console.WriteLine($"A Slime appears! HP {MonsterHp}, DEF {monsterDefense}");
 
             // Step 2
-            Console.WriteLine("=== BATTLE MENU ===");
             Console.WriteLine("1) Attack");
             Console.WriteLine("2) Fire Magic");
             Console.WriteLine("3) Defend");
             Console.WriteLine("4) Run");
             Console.WriteLine("5) Ice Spear");
-
             Console.Write("Choose (1-5): ");
             int.TryParse(Console.ReadLine(), out int command);
 
